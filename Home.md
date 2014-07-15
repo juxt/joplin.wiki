@@ -1,2 +1,3 @@
 - [Joplin Tutorial](https://github.com/martintrojer/joplin/wiki/tutorial)
 - [Using Joplin with Leiningen](https://github.com/martintrojer/joplin/wiki/Using-joplin-with-Leiningen)
+- [Calling Joplin programmatically](https://github.com/martintrojer/joplin/wiki/Calling-Joplin-programmatically)
