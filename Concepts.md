@@ -1,8 +1,8 @@
 In joplin you declare 3 main components (databases, migrators, seeds) and combine them into environments. All these components have names and are defines in maps.
 
-## databases
+## :databases
 
-A database is defined by a map containing a type and various configuration settings relevant for that type. Follow these links for details of the [SQL](), [ElasticSearch]() and [Datomic]() database types.
+A database is defined by a map containing a type and various configuration settings relevant for that type. Typically these settings will be connection and credential information.
 
 Example
 ```
@@ -11,11 +11,11 @@ Example
            }
 ```
 
-## migrators
+## :migrators
 
 Migrators are named strings which value signifies a path on the local filesystem. This path will be scanned for files representing the migrators. You add a migrator creating a file (with the right name and structure) in this folder. Please note that joplin provides functions for creating scaffolds of these files.
 
-The rules for the migrator files can vary depending on database type, see links above for details.
+The rules for the migrator files can vary depending on database type.
 
 Joplin keeps track of which migrators have been applied to the database. Thus the migration operation is idempotent. This allows to rollback migrations.
 
@@ -25,9 +25,9 @@ Example
             :es-mig "joplin/migrators/es"}
 ```
 
-The `joplin.{jdbc/elasticsearch/datomic}.database` namespace contains helpers for creating tables, attributes, indicies etc for the different database types. Thee the [example project]() for details.
+The `joplin.{jdbc/elasticsearch/zookeeper/cassandra/datomic}.database` namespace contains helpers for creating tables, attributes, indices etc for the different database types. See the [example project]() for details.
 
-## seeds
+## :seeds
 
 A seed is a named string which value signifies a clojure function (a var name) which seeds a given database. Joplin guarantees that seeds are only run when all migrations has been applied so you can safely make assumptions about the schema in this function.
 
@@ -40,11 +40,11 @@ Example
         :zk-seed "seeds.zk/run"}
 ```
 
-The `joplin.{jdbc/elasticsearch/datomic}.database` namespace contains helpers for creating and remove data etc for the different database types. Thee the [example project]() for details.
+The `joplin.{jdbc/elasticsearch/zookeeper/cassandra/datomic}.database` namespace contains helpers for creating and remove data etc for the different database types. See the [example project]() for details.
 
-## environments
+## :environments
 
-Environments is a named collection of db/migrators/seed tuples. A environemnt can thus contain multiple databases. The database, migrator, seed in an environment must defined the relevant sections described above.
+Environments is a named collection of db/migrators/seed tuples. A environment can thus contain multiple databases. The database, migrator, seed in an environment must defined the relevant sections described above.
 
 You can migrate/seed and entire environment or individual database inside that environment.
 
