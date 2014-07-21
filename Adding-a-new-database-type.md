@@ -2,7 +2,7 @@ To introduce a new database type into Joplin there are 2 interfaces you need to 
 
 ## The ragtime interface
 
-The ragtime [Migratable protocol]() contains three functions signatures. Implementing them is usually straight forward, see the [joplin.cassandra]() project.
+The ragtime [Migratable protocol](https://github.com/weavejester/ragtime/blob/master/ragtime.core/src/ragtime/core.clj#L6) contains three functions signatures. Implementing them is usually straight forward, see the [joplin.cassandra](https://github.com/juxt/joplin/blob/master/joplin.cassandra/src/joplin/cassandra/database.clj#L29) project.
 
 ## The joplin interface
 
@@ -25,4 +25,4 @@ Reset (re-migrate and seed) target database described by a joplin database map.
 - create-migration
 Create migrations file(s) for target database described by a joplin database map. The first argument must be the name of the migration to create"
 
-There are various helper functions in joplin.core that should make writing them simple, see the [joplin.cassandra]() project.
+There are various helper functions in joplin.core that should make writing them simple, see the [joplin.cassandra](https://github.com/juxt/joplin/blob/master/joplin.cassandra/src/joplin/cassandra/database.clj#L55) project.

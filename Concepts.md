@@ -25,7 +25,7 @@ Example
             :es-mig "joplin/migrators/es"}
 ```
 
-The `joplin.{jdbc/elasticsearch/zookeeper/cassandra/datomic}.database` namespace contains helpers for creating tables, attributes, indices etc for the different database types. See the [example project]() for details.
+The `joplin.{jdbc/elasticsearch/zookeeper/cassandra/datomic}.database` namespace contains helpers for creating tables, attributes, indices etc for the different database types. See the [example project](https://github.com/juxt/joplin/tree/master/example/joplin/migrators) for details.
 
 ## :seeds
 
@@ -40,7 +40,7 @@ Example
         :zk-seed "seeds.zk/run"}
 ```
 
-The `joplin.{jdbc/elasticsearch/zookeeper/cassandra/datomic}.database` namespace contains helpers for creating and remove data etc for the different database types. See the [example project]() for details.
+The `joplin.{jdbc/elasticsearch/zookeeper/cassandra/datomic}.database` namespace contains helpers for creating and remove data etc for the different database types. See the [example project](https://github.com/juxt/joplin/tree/master/example/joplin/seeds) for details.
 
 ## :environments
 
