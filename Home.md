@@ -1,2 +1,3 @@
 - [Concepts](https://github.com/juxt/joplin/wiki/concepts)
 - [Adding a new database type](https://github.com/juxt/joplin/wiki/Adding-a-new-database-type)
+- [FAQ](https://github.com/juxt/joplin/wiki/faq)

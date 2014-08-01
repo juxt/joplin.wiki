@@ -1,4 +1,4 @@
-In joplin you declare 3 main components (databases, migrators, seeds) and combine them into environments. All these components have names and are defines in maps.
+In Joplin you declare 3 main components (databases, migrators, seeds) and combine them into environments. All these components have names and are defined in clojure maps.
 
 ## :databases
 
@@ -13,11 +13,11 @@ Example
 
 ## :migrators
 
-Migrators are named strings which value signifies a path on the local filesystem. This path will be scanned for files representing the migrators. You add a migrator creating a file (with the right name and structure) in this folder. Please note that joplin provides functions for creating scaffolds of these files.
+Migrators are named strings which value signifies a path on the local filesystem or classpath or a resource path in jar on the classpath. This path will be scanned for files containing the migrators. You add a migrator by creating a file (with the right name and structure) in this folder. Please note that Joplin provides functions for creating scaffolds of these files.
 
 The rules for the migrator files can vary depending on database type.
 
-Joplin keeps track of which migrators have been applied to the database. Thus the migration operation is idempotent. This allows to rollback migrations.
+Joplin keeps track of which migrators have been applied to the database. Thus the migration operation is idempotent. This allows rollback of migrations.
 
 Example
 ```
@@ -29,7 +29,7 @@ The `joplin.{jdbc/elasticsearch/zookeeper/cassandra/datomic}.database` namespace
 
 ## :seeds
 
-A seed is a named string which value signifies a clojure function (a var name) which seeds a given database. Joplin guarantees that seeds are only run when all migrations has been applied so you can safely make assumptions about the schema in this function.
+A seed is a named string which value is a clojure function (a var name) which seeds a given database. Joplin guarantees that seeds are only run when all migrations has been applied so you can safely make assumptions about the schema in this function.
 
 Joplin does *not* keep track of which seed functions have been run, thus running them many times might result in duplicate data in the database.
 
@@ -44,7 +44,7 @@ The `joplin.{jdbc/elasticsearch/zookeeper/cassandra/datomic}.database` namespace
 
 ## :environments
 
-Environments is a named collection of db/migrators/seed tuples. A environment can thus contain multiple databases. The database, migrator, seed in an environment must defined the relevant sections described above.
+Environments is a named collection of db/migrators/seed tuples. A environment can thus contain multiple databases. The database, migrator, seed used in an environment must defined the relevant sections described above.
 
 You can migrate/seed and entire environment or individual database inside that environment.
 
