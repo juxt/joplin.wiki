@@ -1,4 +1,4 @@
-## How does Joplin find the migrations?
+## How does Joplin find the migrators?
 
 Joplin tries quite hard to locate the folder with migration files. It goes through a three step process;
 
