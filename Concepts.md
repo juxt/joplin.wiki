@@ -11,6 +11,18 @@ Example
            }
 ```
 
+Connection URIs are the same as in JDBC, for example, for PostgreSQL:
+
+``` clojure
+{:type :jdbc :url "jdbc:postgresql://localhost/test?user=elephant&password=secret&ssl=true"}
+```
+
+and MySQL:
+
+``` clojure
+{:type :jdbc :url "jdbc:mysql://localhost/test?user=dolphin&password=secret"}
+```
+
 ## :migrators
 
 Migrators are named strings which value signifies a path on the local filesystem or classpath or a resource path in jar on the classpath. This path will be scanned for files containing the migrators. You add a migrator by creating a file (with the right name and structure) in this folder. Please note that Joplin provides functions for creating scaffolds of these files.
