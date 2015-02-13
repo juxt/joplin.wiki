@@ -1,5 +1,7 @@
 ## How does Joplin find the migrators?
 
+Please note that this does not apply to `:sql` database type, which uses 'local folder' only.
+
 Joplin tries quite hard to locate the folder with migration files. It goes through a three step process;
 
     1. Local folder
