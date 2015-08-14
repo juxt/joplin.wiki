@@ -1,3 +1,4 @@
 - [Concepts](https://github.com/juxt/joplin/wiki/concepts)
+- [Differences between version 0.2 and 0.3](https://github.com/juxt/joplin/wiki/Differences-between-0.2-and-0.3)
 - [Adding a new database type](https://github.com/juxt/joplin/wiki/Adding-a-new-database-type)
 - [FAQ](https://github.com/juxt/joplin/wiki/faq)
