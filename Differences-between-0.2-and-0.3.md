@@ -10,7 +10,11 @@
 
 * The `create-migration` multimethod now takes on more required argument (the name of the migration).
 
-* For SQL and JDBC migrators, the name of the migration table can now be set with the `:migrations-table` key in the :db map
+* For SQL/JDBC migrators, the name of the migration table can now be set with the `:migrations-table` key in the :databases map.
+
+* For SQL/JDBC migrators a newer version of org.clojure/java.jdbc is used, and many functions has been moved to the `clojure.java.jdbc.deprecated` namespace.
+
+* Joplin now supports specifying ragtimes conflict strategies when migrating.
 
 ## Ragtime differences
 
