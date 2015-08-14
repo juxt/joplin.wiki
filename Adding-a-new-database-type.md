@@ -2,7 +2,7 @@ To introduce a new database type into Joplin there are 2 interfaces you need to 
 
 ## The ragtime interface
 
-The ragtime [Migratable protocol](https://github.com/weavejester/ragtime/blob/master/ragtime.core/src/ragtime/core.clj#L6) contains three functions signatures. Implementing them is usually straight forward, see the [joplin.cassandra](https://github.com/juxt/joplin/blob/master/joplin.cassandra/src/joplin/cassandra/database.clj#L29) project.
+The ragtime [DataStore protocol](https://github.com/weavejester/ragtime/blob/master/ragtime.core/src/ragtime/protocols.clj#L12) contains three functions signatures. Implementing them is usually straight forward, see the [joplin.cassandra](https://github.com/juxt/joplin/blob/master/joplin.cassandra/src/joplin/cassandra/database.clj#L29) project.
 
 ## The joplin interface
 
