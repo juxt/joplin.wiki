@@ -19,8 +19,8 @@ Rollback target database described by a joplin database map N steps. N is an opt
 - seed-db
 Migrate target database described by a joplin database map.
 
-- reset-db
-Reset (re-migrate and seed) target database described by a joplin database map.
+- pending-db
+Get a list of pending migrations.
 
 - create-migration
 Create migrations file(s) for target database described by a joplin database map. The first argument must be the name of the migration to create"
