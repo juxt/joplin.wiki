@@ -26,4 +26,4 @@ Joplin 0.3 depends on ragtime 0.5, which contains a number of breaking changes.
 
 * SQL migrations can now be provided in 2 flavours, `.edn` and `.sql` files.
 
-`.sql` files now needs a markers between different SQL statements. For more details [see here](https://github.com/weavejester/ragtime/wiki/SQL-Migrations)
+`.sql` files now needs a marker `--;;` between different SQL statements. For more details [see here](https://github.com/weavejester/ragtime/wiki/SQL-Migrations)
