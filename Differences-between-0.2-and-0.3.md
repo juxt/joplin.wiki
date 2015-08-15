@@ -26,4 +26,4 @@
 
 Joplin 0.3 depends on ragtime 0.5, which contains some breaking changes.
 
-* The main protocol that describes a datastore is now called `ragtime.protocols/DataStore` (was `ragtime.core/Migratable`) and is located in the `ragtime.protocols` namespace.
+* The main protocol that describes a datastore is now called `ragtime.protocols/DataStore` (was `ragtime.core/Migratable`).
