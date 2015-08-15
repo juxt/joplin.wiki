@@ -10,6 +10,8 @@
 
 * The `create-migration` multimethod now takes on more required argument (the name of the migration).
 
+* JDBC migrators are passed a db with a new shape, the connection info you need to pass to `clojure.java.jdbc` is now located in the `:db-spec` key.
+
 * For SQL/JDBC migrators, the name of the migration table can now be set with the `:migrations-table` key in the :databases map.
 
 * For SQL/JDBC migrators a newer version of org.clojure/java.jdbc is used, and many functions has been moved to the `clojure.java.jdbc.deprecated` namespace.
