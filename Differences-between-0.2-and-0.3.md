@@ -18,7 +18,7 @@
 
 * The `create-migration` multimethod now takes on more required argument (the name of the migration).
 
-* For SQL/JDBC migrators, the name of the migration table can now be set with the `:migrations-table` key in the :databases map.
+* For `:sql`/ `:jdbc` migrators, the name of the migration table can now be set with the `:migrations-table` key in the :databases map.
 
 * Joplin now supports specifying ragtimes conflict strategies when migrating.
 
