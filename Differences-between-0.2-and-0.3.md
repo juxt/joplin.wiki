@@ -1,6 +1,6 @@
 ## Joplin differences
 
-* Joplin configuration is no longer located in the `project.clj` file. Instead your code is responsible for providing the Joplin configuration map. See the [example project](https://github.com/juxt/joplin/tree/master/example) on how to do this. 
+* Joplin configuration is no longer located in the `project.clj` file. Instead your code is responsible for providing the Joplin configuration map. See the [example project](https://github.com/juxt/joplin/blob/master/example/src/alias.clj#L11) on how to do this. 
 
 * The joplin leiningen plugin has been removed, similar functionality can be achieved using lein aliases. See the [example project](https://github.com/juxt/joplin/blob/master/example/project.clj#L14) for details.
 
