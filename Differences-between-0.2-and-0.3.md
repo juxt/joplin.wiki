@@ -2,7 +2,7 @@
 
 * `:sql` migrator files can now be either `.sql` or `.edn`. See [here](https://github.com/weavejester/ragtime/wiki/SQL-Migrations) for details.
 
-* `.sql` files now needs a marker `--;;` between different SQL statements. For more details [see here](https://github.com/weavejester/ragtime/wiki/SQL-Migrations#sql).
+* `.sql` files now needs a marker `--;;` between different SQL statements. For more details [see here](https://github.com/weavejester/ragtime/wiki/SQL-Migrations#sql). Please note that not all databases require this, for instance PSQL seems to be fine without.
 
 * For `:jdbc` migrators a newer version of org.clojure/java.jdbc is used, and many functions has been moved to the `clojure.java.jdbc.deprecated` namespace.
 
