@@ -10,19 +10,19 @@ The joplin interface consist of 5 multi-methods, they all share the same signatu
 
 The target map will consist of 3 keys; `:db, :migrator, :seed`. They are filled in by the joplin leiningen plugin or by the caller in joplin is used programatically.
 
-- migrate-db
+- `migrate-db`
 Migrate target database described by a joplin database map.
 
-- rollback-db
+- `rollback-db`
 Rollback target database described by a joplin database map N steps. N is an optional argument and if present should be the first in args.
 
-- seed-db
+- `seed-db`
 Migrate target database described by a joplin database map.
 
-- pending-db
+- `pending-db`
 Get a list of pending migrations.
 
-- create-migration
+- `create-migration`
 Create migrations file(s) for target database described by a joplin database map. The first argument must be the name of the migration to create"
 
 There are various helper functions in joplin.core that should make writing them simple, see the [joplin.cassandra](https://github.com/juxt/joplin/blob/master/joplin.cassandra/src/joplin/cassandra/database.clj#L55) project.
