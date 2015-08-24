@@ -6,7 +6,7 @@ The ragtime [DataStore protocol](https://github.com/weavejester/ragtime/blob/mas
 
 ## The joplin interface
 
-The joplin interface consist of 5 multi-methods, they all share the same signature `[target & args]` and dispatch on the `:type` key in the `:db` map in `target`.
+The joplin interface consist of 5 multi-methods, they all share the same signature `[target & args]` and dispatch on `(get-in target [:db :type])`.
 
 The target map will consist of 3 keys; `:db, :migrator, :seed`. They are filled in by the joplin leiningen plugin or by the caller in joplin is used programatically.
 
