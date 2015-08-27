@@ -23,7 +23,7 @@ This caters for the use-case when the migrators are defined in separate project 
 
 Seeds are basic clojure functions and must appear on the classpath. Joplin does not do any extra work to find them.
 
-## How does I make joplin quiet (remove all the println)?
+## How do I make joplin quiet (remove all the println)?
 
 Wrap all calls to joplin with `with-out-str`, for example
 ```
