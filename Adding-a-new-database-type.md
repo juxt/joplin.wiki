@@ -17,7 +17,7 @@ Migrate target database described by a joplin database map.
 Rollback target database described by a joplin database map N steps. N is an optional argument and if present should be the first in args.
 
 - `seed-db`
-Migrate target database described by a joplin database map.
+Write seed data to target database described by a joplin database map.
 
 - `pending-db`
 Get a list of pending migrations.
