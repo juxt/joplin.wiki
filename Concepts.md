@@ -58,7 +58,7 @@ The `joplin.{jdbc/elasticsearch/zookeeper/cassandra/datomic}.database` namespace
 
 Environments is a named collection of db/migrators/seed tuples. A environment can thus contain multiple databases. The database, migrator, seed used in an environment must defined the relevant sections described above.
 
-You can migrate/seed and entire environment or individual database inside that environment.
+You can migrate/seed an entire environment or individual database inside that environment.
 
 Example
 ```
